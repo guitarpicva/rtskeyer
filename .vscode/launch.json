@@ -11,7 +11,7 @@
             "program": "bin/rtskeyer.dart",
             "args": [
                 "20",
-                "/dev/ttyUSB0",
+                "COM3",
                 "ab4mw"
             ]
         }
