@@ -59,3 +59,12 @@ For Windows, there is a libserialport that can be installed as a .dll file, and
 which can be placed in the working directory with the binary.
 
 Never tested on MacOS but I'm sure something similar is available for libserialport.
+
+## Building the Program
+
+Using Dart v 3.12 or newer, run the command:
+
+```dart build cli -t bin/rtskeyer.dart```
+
+The Dart compiler will finish with the path to the completed build.
+Copy that file, macros.json and settings.json (and for Windows, the serialport.dll file) to the target directory and run it as above.
